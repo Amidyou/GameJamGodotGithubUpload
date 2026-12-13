@@ -1,0 +1,370 @@
+[gd_scene format=3 uid="uid://dvaqe68i8vpff"]
+
+[ext_resource type="Script" uid="uid://d3gp4tww1ref" path="res://video.gd" id="1_06t4h"]
+[ext_resource type="Script" uid="uid://bybvmxbh7owoq" path="res://main_menu.gd" id="1_fu7sn"]
+[ext_resource type="Script" uid="uid://dhm64ah2uxf27" path="res://audio.gd" id="2_fu7sn"]
+[ext_resource type="Script" uid="uid://cn04jasbosw4e" path="res://cranck.gd" id="2_jix8l"]
+
+[node name="MainMenu" type="Control" unique_id=1439011428 node_paths=PackedStringArray("menu", "main_settings", "video_settings", "audio_settings", "cranck", "back_button", "settings_button", "cranck_button", "video_button", "audio_button")]
+custom_minimum_size = Vector2(275, 200)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 275.0
+offset_bottom = 200.0
+script = ExtResource("1_fu7sn")
+menu = NodePath("Menu")
+main_settings = NodePath("Settings")
+video_settings = NodePath("Video")
+audio_settings = NodePath("Audio")
+cranck = NodePath("Cranck")
+back_button = NodePath("Back_button")
+settings_button = NodePath("Menu/Control2/settings")
+cranck_button = NodePath("Menu/Control4/Cranck")
+video_button = NodePath("Settings/Control/Video")
+audio_button = NodePath("Settings/Control2/Audio")
+
+[node name="Menu" type="VBoxContainer" parent="." unique_id=1761271202]
+visible = false
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 100.0
+
+[node name="Control" type="Control" parent="Menu" unique_id=1199701756]
+layout_mode = 2
+size_flags_horizontal = 5
+size_flags_vertical = 7
+
+[node name="Label" type="Label" parent="Menu/Control" unique_id=602982727]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "start/resume press esc"
+
+[node name="Control2" type="Control" parent="Menu" unique_id=127078477]
+layout_mode = 2
+size_flags_horizontal = 5
+size_flags_vertical = 7
+
+[node name="settings" type="Button" parent="Menu/Control2" unique_id=1384512017]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -15.5
+offset_bottom = 15.5
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(50, 15.5)
+text = "settings"
+
+[node name="Control3" type="Control" parent="Menu" unique_id=1287210130]
+layout_mode = 2
+size_flags_horizontal = 5
+size_flags_vertical = 7
+
+[node name="quit" type="Button" parent="Menu/Control3" unique_id=371813849]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -15.5
+offset_bottom = 15.5
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(50, 15.5)
+text = "quit"
+
+[node name="Control4" type="Control" parent="Menu" unique_id=1405898751]
+layout_mode = 2
+size_flags_horizontal = 5
+size_flags_vertical = 7
+
+[node name="Cranck" type="Button" parent="Menu/Control4" unique_id=1229471440]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -15.5
+offset_bottom = 15.5
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(50, 15.5)
+text = "Cranck"
+
+[node name="Cranck" type="VBoxContainer" parent="." unique_id=779315786 node_paths=PackedStringArray("cranck_1", "cranck_2", "cranck_3", "cranck_4", "cranck_5", "cranck_6", "cranck_7", "cranck_8", "cranck_9", "cranck_10", "cranck_11")]
+visible = false
+layout_mode = 0
+offset_right = 146.0
+offset_bottom = 93.0
+script = ExtResource("2_jix8l")
+cranck_1 = NodePath("HBoxContainer/1")
+cranck_2 = NodePath("HBoxContainer/2")
+cranck_3 = NodePath("HBoxContainer/3")
+cranck_4 = NodePath("HBoxContainer/4")
+cranck_5 = NodePath("HBoxContainer/5")
+cranck_6 = NodePath("HBoxContainer2/6")
+cranck_7 = NodePath("HBoxContainer2/7")
+cranck_8 = NodePath("HBoxContainer2/8")
+cranck_9 = NodePath("HBoxContainer2/9")
+cranck_10 = NodePath("HBoxContainer2/10")
+cranck_11 = NodePath("HBoxContainer2/11")
+
+[node name="Label" type="Label" parent="Cranck" unique_id=787626432]
+layout_mode = 2
+text = "Cranck"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Cranck" unique_id=1792881814]
+layout_mode = 2
+
+[node name="1" type="Button" parent="Cranck/HBoxContainer" unique_id=1698270985]
+layout_mode = 2
+text = "1"
+
+[node name="2" type="Button" parent="Cranck/HBoxContainer" unique_id=1348022001]
+layout_mode = 2
+text = "2"
+
+[node name="3" type="Button" parent="Cranck/HBoxContainer" unique_id=876769151]
+layout_mode = 2
+text = "3"
+
+[node name="4" type="Button" parent="Cranck/HBoxContainer" unique_id=1995755804]
+layout_mode = 2
+text = "4"
+
+[node name="5" type="Button" parent="Cranck/HBoxContainer" unique_id=2131465654]
+layout_mode = 2
+text = "5"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Cranck" unique_id=1975476541]
+layout_mode = 2
+
+[node name="6" type="Button" parent="Cranck/HBoxContainer2" unique_id=1807205883]
+layout_mode = 2
+text = "6"
+
+[node name="7" type="Button" parent="Cranck/HBoxContainer2" unique_id=624334573]
+layout_mode = 2
+text = "7"
+
+[node name="8" type="Button" parent="Cranck/HBoxContainer2" unique_id=800715587]
+layout_mode = 2
+text = "8"
+
+[node name="9" type="Button" parent="Cranck/HBoxContainer2" unique_id=993819009]
+layout_mode = 2
+text = "9"
+
+[node name="10" type="Button" parent="Cranck/HBoxContainer2" unique_id=1752802903]
+layout_mode = 2
+text = "10"
+
+[node name="11" type="Button" parent="Cranck/HBoxContainer2" unique_id=766639427]
+layout_mode = 2
+text = "11"
+
+[node name="Settings" type="VBoxContainer" parent="." unique_id=1485104546]
+visible = false
+custom_minimum_size = Vector2(100, 130)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Control" type="Control" parent="Settings" unique_id=58688330]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Video" type="Button" parent="Settings/Control" unique_id=1268085442]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -15.5
+offset_bottom = 15.5
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(50, 14.5)
+text = "video"
+
+[node name="Control2" type="Control" parent="Settings" unique_id=313651894]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Audio" type="Button" parent="Settings/Control2" unique_id=704488170]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -15.5
+offset_bottom = 15.5
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(50, 15.5)
+text = "audio"
+
+[node name="Video" type="VBoxContainer" parent="." unique_id=1401703712 node_paths=PackedStringArray("resolution_option", "fullscreen_check", "borderless_check", "vsync_check")]
+visible = false
+custom_minimum_size = Vector2(165, 150)
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_06t4h")
+resolution_option = NodePath("HBoxContainer/Resolution")
+fullscreen_check = NodePath("HBoxContainer2/FullScreen")
+borderless_check = NodePath("HBoxContainer3/Borderless")
+vsync_check = NodePath("HBoxContainer4/VSync")
+
+[node name="Label" type="Label" parent="Video" unique_id=1067134567]
+layout_mode = 2
+text = "video"
+horizontal_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Video" unique_id=17722143]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="Label" type="Label" parent="Video/HBoxContainer" unique_id=420960564]
+layout_mode = 2
+text = "Resolution"
+
+[node name="Resolution" type="OptionButton" parent="Video/HBoxContainer" unique_id=1432425440]
+layout_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Video" unique_id=1663973007]
+layout_mode = 2
+size_flags_horizontal = 8
+theme_override_constants/separation = 50
+
+[node name="Label" type="Label" parent="Video/HBoxContainer2" unique_id=945050192]
+layout_mode = 2
+text = "Fullscreen"
+
+[node name="FullScreen" type="CheckBox" parent="Video/HBoxContainer2" unique_id=770567389]
+layout_mode = 2
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="Video" unique_id=1516804042]
+layout_mode = 2
+size_flags_horizontal = 8
+theme_override_constants/separation = 50
+
+[node name="Label" type="Label" parent="Video/HBoxContainer3" unique_id=1906057667]
+layout_mode = 2
+text = "Borderless"
+
+[node name="Borderless" type="CheckBox" parent="Video/HBoxContainer3" unique_id=913435232]
+layout_mode = 2
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="Video" unique_id=789353820]
+layout_mode = 2
+size_flags_horizontal = 8
+theme_override_constants/separation = 50
+
+[node name="Label" type="Label" parent="Video/HBoxContainer4" unique_id=1883139466]
+layout_mode = 2
+text = "VSync"
+
+[node name="VSync" type="CheckBox" parent="Video/HBoxContainer4" unique_id=1825148111]
+layout_mode = 2
+
+[node name="Audio" type="VBoxContainer" parent="." unique_id=482027655 node_paths=PackedStringArray("master_slider", "music_slider", "sfx_slider", "voice_slider")]
+visible = false
+custom_minimum_size = Vector2(195, 150)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_fu7sn")
+master_slider = NodePath("HBoxContainer/Master")
+music_slider = NodePath("HBoxContainer2/Music")
+sfx_slider = NodePath("HBoxContainer3/SFX")
+voice_slider = NodePath("HBoxContainer4/Voice?")
+
+[node name="Label" type="Label" parent="Audio" unique_id=370735718]
+layout_mode = 2
+text = "Audio"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Audio" unique_id=303498980]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 25
+
+[node name="Label" type="Label" parent="Audio/HBoxContainer" unique_id=1122105932]
+layout_mode = 2
+text = "Master"
+
+[node name="Master" type="HSlider" parent="Audio/HBoxContainer" unique_id=156738695]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Audio" unique_id=1848799402]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 25
+
+[node name="Label" type="Label" parent="Audio/HBoxContainer2" unique_id=133471325]
+layout_mode = 2
+text = "Music"
+
+[node name="Music" type="HSlider" parent="Audio/HBoxContainer2" unique_id=1988314586]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="Audio" unique_id=517542007]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 25
+
+[node name="Label" type="Label" parent="Audio/HBoxContainer3" unique_id=1271676178]
+layout_mode = 2
+text = "SFX"
+
+[node name="SFX" type="HSlider" parent="Audio/HBoxContainer3" unique_id=2078975130]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="Audio" unique_id=519778486]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 25
+
+[node name="Label" type="Label" parent="Audio/HBoxContainer4" unique_id=907228482]
+layout_mode = 2
+text = "Voice?"
+
+[node name="Voice?" type="HSlider" parent="Audio/HBoxContainer4" unique_id=475615639]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+
+[node name="Back_button" type="Button" parent="." unique_id=1984731761]
+visible = false
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -31.0
+offset_right = 45.0
+grow_vertical = 0
+text = "back"
